@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dear Mom</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="cover" class="screen">
+  <h1>To The Most Wonderful Woman in My Life</h1>
+  <p>A little letter, written with endless love.</p>
+  <div class="envelope" aria-hidden="true"><div class="back"></div><div class="note">Dear Mom,</div><div class="front"></div><div class="flap"></div><div class="seal">✿</div></div>
+  <button id="open" type="button">Open Your Letter</button>
+</header>
+
+<div id="content">
+<nav aria-label="Sections"><a href="#letter">Letter</a><a href="#memories">Memories</a><a href="#thanks">Thanks</a><a href="#closing">With love</a></nav>
+<main>
+<section id="letter" aria-label="The letter">
+  <article class="paper">
+    <!-- EDIT YOUR LETTER HERE: one <p> per paragraph -->
+    <p>Dear Mom,</p>
+    <p>I may not always find the right words to express how much you mean to me. Sometimes, I get too busy with my own journey that I forget to tell you how grateful I am to have you.</p>
+    <p>Thank you for every prayer, every sacrifice, every piece of advice, and every little thing you have done for me.</p>
+    <p>I know I cannot repay everything you have given me, but I hope I can make you proud through every step I take.</p>
+    <p>Happy Mother's Day, Mom.</p>
+    <p>With all my love.</p>
+  </article>
+</section>
+
+<section id="memories">
+  <h2>Our Memories</h2>
+  <div class="gallery">
+    <figure class="reveal"><img src="assets/images/photo1.svg" alt="Family memory 1" loading="lazy"><figcaption>Where it all began</figcaption></figure>
+    <figure class="reveal"><img src="assets/images/photo2.svg" alt="Family memory 2" loading="lazy"><figcaption>Your warm smile</figcaption></figure>
+    <figure class="reveal"><img src="assets/images/photo3.svg" alt="Family memory 3" loading="lazy"><figcaption>Home, together</figcaption></figure>
+  </div>
+</section>
+
+<section id="thanks">
+  <h2>A Thousand Thanks</h2>
+  <ul>
+    <li class="reveal">Thank you for being my first home.</li>
+    <li class="reveal">Thank you for every prayer you whisper for me.</li>
+    <li class="reveal">Thank you for believing in me.</li>
+    <li class="reveal">Thank you for loving me even on my hardest days.</li>
+  </ul>
+</section>
+
+<section id="closing" class="screen">
+  <div class="bloom reveal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+  <h2>Happy Mother's Day</h2>
+  <p>No matter how far I go, a part of me will always find its way home to you.</p>
+  <p class="sign">With love, Your Child.</p>
+  <footer>Made with love, December 22, 2026.</footer>
+</section>
+</main>
+<button id="music" type="button" aria-pressed="false">Play music</button>
+<audio id="song" src="assets/music/song.mp3" loop preload="none"></audio>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
